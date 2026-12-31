@@ -1,0 +1,9 @@
+{
+  "uuid": "speedtest-gauge@sweav02.github.io",
+  "name": "Speedtest Gauge",
+  "description": "Top-bar internet speed test with a live speedometer gauge. Requires Ookla speedtest CLI.",
+  "url": "https://github.com/sweav02/speedtest-gauge",
+  "shell-version": ["45", "46", "47", "48"],
+  "settings-schema": "org.gnome.shell.extensions.speedtest-gauge",
+  "version": 1
+}

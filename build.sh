@@ -20,6 +20,7 @@ mkdir -p "${STAGE_DIR}/icons" "${STAGE_DIR}/schemas"
 cp "${SCRIPT_DIR}/metadata.json" "${STAGE_DIR}/"
 cp "${SCRIPT_DIR}/extension.js" "${STAGE_DIR}/"
 cp "${SCRIPT_DIR}/prefs.js" "${STAGE_DIR}/"
+cp "${SCRIPT_DIR}/LICENSE" "${STAGE_DIR}/"
 cp "${SCRIPT_DIR}"/icons/*.svg "${STAGE_DIR}/icons/"
 cp "${SCRIPT_DIR}"/schemas/*.gschema.xml "${STAGE_DIR}/schemas/"
 
@@ -31,6 +32,7 @@ if command -v gnome-extensions >/dev/null 2>&1; then
 
     gnome-extensions pack --force \
         --extra-source=icons \
+        --extra-source=LICENSE \
         "${SCHEMA_ARGS[@]}" \
         -o "${BUILD_DIR}" \
         "${STAGE_DIR}"
